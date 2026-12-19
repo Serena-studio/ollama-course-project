@@ -1,0 +1,423 @@
+[
+  {
+    "pack_id": "P2026-001",
+    "documents": [
+      {
+        "doc_id": "P2026-001-INV",
+        "pack_id": "P2026-001",
+        "doc_type": "invoice",
+        "doc_no": "INV-P2026-001",
+        "source_file": "P2026-001/商业发票.pdf",
+        "page_ref": "p1",
+        "payload": {
+          "goods_name": "蓝牙耳机",
+          "unit": "件",
+          "quantity": 1000,
+          "package_count": 50,
+          "unit_price": 180,
+          "amount": 180000
+        }
+      },
+      {
+        "doc_id": "P2026-001-PL",
+        "pack_id": "P2026-001",
+        "doc_type": "packing_list",
+        "doc_no": "PL-P2026-001",
+        "source_file": "P2026-001/装箱单.pdf",
+        "page_ref": "p2",
+        "payload": {
+          "goods_name": "蓝牙耳机",
+          "unit": "件",
+          "quantity": 1000,
+          "package_count": 50,
+          "unit_price": 180,
+          "amount": 180000
+        }
+      },
+      {
+        "doc_id": "P2026-001-ORD",
+        "pack_id": "P2026-001",
+        "doc_type": "order",
+        "doc_no": "ORD-P2026-001",
+        "source_file": "P2026-001/订单.pdf",
+        "page_ref": "p1",
+        "payload": {
+          "goods_name": "蓝牙耳机",
+          "unit": "件",
+          "quantity": 1000,
+          "package_count": 50,
+          "unit_price": 180,
+          "amount": 180000
+        }
+      }
+    ],
+    "versions": [
+      {
+        "version_id": "V-P2026-001-INV-v1",
+        "doc_id": "P2026-001-INV",
+        "version_no": "v1",
+        "is_effective": 1,
+        "confirm_state": "confirmed",
+        "void_reason": null,
+        "valid_until": null,
+        "business_time": "2026-12-01T09:00:00"
+      },
+      {
+        "version_id": "V-P2026-001-PL-v1",
+        "doc_id": "P2026-001-PL",
+        "version_no": "v1",
+        "is_effective": 1,
+        "confirm_state": "confirmed",
+        "void_reason": null,
+        "valid_until": null,
+        "business_time": "2026-12-02T09:00:00"
+      },
+      {
+        "version_id": "V-P2026-001-ORD-v1",
+        "doc_id": "P2026-001-ORD",
+        "version_no": "v1",
+        "is_effective": 1,
+        "confirm_state": "confirmed",
+        "void_reason": null,
+        "valid_until": null,
+        "business_time": "2026-11-30T09:00:00"
+      }
+    ],
+    "handovers": [
+      {
+        "handover_id": "H-P2026-001-0",
+        "pack_id": "P2026-001",
+        "node": "客户提供",
+        "from_role": "客户",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-001-1",
+        "pack_id": "P2026-001",
+        "node": "单证检查",
+        "from_role": "单证专员",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "见缺项清单",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-001-2",
+        "pack_id": "P2026-001",
+        "node": "人工确认",
+        "from_role": "单证专员",
+        "to_role": "业务负责人",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-001-3",
+        "pack_id": "P2026-001",
+        "node": "委托作业",
+        "from_role": "单证专员",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-001-4",
+        "pack_id": "P2026-001",
+        "node": "归档",
+        "from_role": "单证专员",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "pack_id": "P2026-002",
+    "documents": [
+      {
+        "doc_id": "P2026-002-INV",
+        "pack_id": "P2026-002",
+        "doc_type": "invoice",
+        "doc_no": "INV-P2026-002",
+        "source_file": "P2026-002/商业发票.pdf",
+        "page_ref": "p1",
+        "payload": {
+          "goods_name": "无线鼠标",
+          "unit": "件",
+          "quantity": 500,
+          "package_count": 25,
+          "unit_price": 95,
+          "amount": 47500
+        }
+      },
+      {
+        "doc_id": "P2026-002-PL",
+        "pack_id": "P2026-002",
+        "doc_type": "packing_list",
+        "doc_no": "PL-P2026-002",
+        "source_file": "P2026-002/装箱单.pdf",
+        "page_ref": "p2",
+        "payload": {
+          "goods_name": "无线鼠标",
+          "unit": "件",
+          "quantity": 600,
+          "package_count": 30,
+          "unit_price": 95,
+          "amount": 57000
+        }
+      },
+      {
+        "doc_id": "P2026-002-ORD",
+        "pack_id": "P2026-002",
+        "doc_type": "order",
+        "doc_no": "ORD-P2026-002",
+        "source_file": "P2026-002/订单.pdf",
+        "page_ref": "p1",
+        "payload": {
+          "goods_name": "无线鼠标",
+          "unit": "件",
+          "quantity": 500,
+          "package_count": 25,
+          "unit_price": 95,
+          "amount": 47500
+        }
+      }
+    ],
+    "versions": [
+      {
+        "version_id": "V-P2026-002-INV-v1",
+        "doc_id": "P2026-002-INV",
+        "version_no": "v1",
+        "is_effective": 1,
+        "confirm_state": "confirmed",
+        "void_reason": null,
+        "valid_until": null,
+        "business_time": "2026-12-01T09:00:00"
+      },
+      {
+        "version_id": "V-P2026-002-PL-v1",
+        "doc_id": "P2026-002-PL",
+        "version_no": "v1",
+        "is_effective": 1,
+        "confirm_state": "unconfirmed",
+        "void_reason": null,
+        "valid_until": null,
+        "business_time": "2026-12-02T09:00:00"
+      },
+      {
+        "version_id": "V-P2026-002-ORD-v1",
+        "doc_id": "P2026-002-ORD",
+        "version_no": "v1",
+        "is_effective": 1,
+        "confirm_state": "confirmed",
+        "void_reason": null,
+        "valid_until": null,
+        "business_time": "2026-11-30T09:00:00"
+      },
+      {
+        "version_id": "V-P2026-002-PL-v2",
+        "doc_id": "P2026-002-PL",
+        "version_no": "v2",
+        "is_effective": 1,
+        "confirm_state": "unconfirmed",
+        "void_reason": null,
+        "valid_until": null,
+        "business_time": "2026-12-15T09:00:00"
+      }
+    ],
+    "handovers": [
+      {
+        "handover_id": "H-P2026-002-0",
+        "pack_id": "P2026-002",
+        "node": "客户提供",
+        "from_role": "客户",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-002-1",
+        "pack_id": "P2026-002",
+        "node": "单证检查",
+        "from_role": "单证专员",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "见缺项清单",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-002-2",
+        "pack_id": "P2026-002",
+        "node": "人工确认",
+        "from_role": "单证专员",
+        "to_role": "业务负责人",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-002-3",
+        "pack_id": "P2026-002",
+        "node": "委托作业",
+        "from_role": "单证专员",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-002-4",
+        "pack_id": "P2026-002",
+        "node": "归档",
+        "from_role": "单证专员",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      }
+    ]
+  },
+  {
+    "pack_id": "P2026-003",
+    "documents": [
+      {
+        "doc_id": "P2026-003-INV",
+        "pack_id": "P2026-003",
+        "doc_type": "invoice",
+        "doc_no": "INV-P2026-003",
+        "source_file": "P2026-003/商业发票.pdf",
+        "page_ref": "p1",
+        "payload": {
+          "goods_name": "笔记本",
+          "unit": "件",
+          "quantity": 200,
+          "package_count": 20,
+          "unit_price": 40,
+          "amount": 8000
+        }
+      },
+      {
+        "doc_id": "P2026-003-PL",
+        "pack_id": "P2026-003",
+        "doc_type": "packing_list",
+        "doc_no": "PL-P2026-003",
+        "source_file": "P2026-003/装箱单.pdf",
+        "page_ref": "p2",
+        "payload": {
+          "goods_name": "笔记本",
+          "unit": "打",
+          "quantity": 200,
+          "package_count": 20,
+          "unit_price": 40,
+          "amount": 8000
+        }
+      },
+      {
+        "doc_id": "P2026-003-ORD",
+        "pack_id": "P2026-003",
+        "doc_type": "order",
+        "doc_no": "ORD-P2026-003",
+        "source_file": "P2026-003/订单.pdf",
+        "page_ref": "p1",
+        "payload": {
+          "goods_name": "笔记本",
+          "unit": "件",
+          "quantity": 200,
+          "package_count": 20,
+          "unit_price": 40,
+          "amount": 8000
+        }
+      }
+    ],
+    "versions": [
+      {
+        "version_id": "V-P2026-003-INV-v1",
+        "doc_id": "P2026-003-INV",
+        "version_no": "v1",
+        "is_effective": 1,
+        "confirm_state": "confirmed",
+        "void_reason": null,
+        "valid_until": null,
+        "business_time": "2026-12-01T09:00:00"
+      },
+      {
+        "version_id": "V-P2026-003-PL-v1",
+        "doc_id": "P2026-003-PL",
+        "version_no": "v1",
+        "is_effective": 1,
+        "confirm_state": "confirmed",
+        "void_reason": null,
+        "valid_until": null,
+        "business_time": "2026-12-02T09:00:00"
+      },
+      {
+        "version_id": "V-P2026-003-ORD-v1",
+        "doc_id": "P2026-003-ORD",
+        "version_no": "v1",
+        "is_effective": 1,
+        "confirm_state": "confirmed",
+        "void_reason": null,
+        "valid_until": null,
+        "business_time": "2026-11-30T09:00:00"
+      }
+    ],
+    "handovers": [
+      {
+        "handover_id": "H-P2026-003-0",
+        "pack_id": "P2026-003",
+        "node": "客户提供",
+        "from_role": "客户",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-003-1",
+        "pack_id": "P2026-003",
+        "node": "单证检查",
+        "from_role": "单证专员",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "见缺项清单",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-003-2",
+        "pack_id": "P2026-003",
+        "node": "人工确认",
+        "from_role": "单证专员",
+        "to_role": "业务负责人",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-003-3",
+        "pack_id": "P2026-003",
+        "node": "委托作业",
+        "from_role": "单证专员",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      },
+      {
+        "handover_id": "H-P2026-003-4",
+        "pack_id": "P2026-003",
+        "node": "归档",
+        "from_role": "单证专员",
+        "to_role": "单证专员",
+        "version_no": "v1",
+        "open_items": "",
+        "deadline": "2026-12-20"
+      }
+    ]
+  }
+]

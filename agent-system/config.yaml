@@ -1,0 +1,48 @@
+project:
+  name: 进出口代理单证一致性核对助手
+  code: AGENT-DOCS-001
+  disclaimer: 合成演练 · 不代表真实授权、业务执行或客户验收
+
+pipeline:
+  nodes: [客户提供, 单证检查, 人工确认, 委托作业, 归档]
+
+field_whitelist: [goods_name, unit, quantity, package_count, unit_price, amount]
+
+markers:
+  missing: "<MISSING>"
+  unconfirmed: "<UNCONFIRMED>"
+
+redlines:
+  manual_queue_on_doubt: true
+  read_only_source: true
+  dual_timestamp: true
+  version_dual_condition: true
+  audit_on_query: true
+  no_physical_delete: true
+  output_disclaimer: true
+
+roles:
+  specialist:
+    can_query: true
+    can_raise_change: true
+    can_confirm: false
+  business_owner:
+    can_query: true
+    can_raise_change: true
+    can_confirm: true
+  auditor:
+    can_query: true
+    can_raise_change: false
+    can_confirm: false
+    can_audit: true
+  model:
+    can_query: true
+    can_raise_change: false
+    can_confirm: false
+
+llm:
+  provider: ollama
+  base_url: http://127.0.0.1:11434
+  model: qwen3.5:9b
+  key_env: AGENT_LLM_KEY
+  timeout_ms: 120000
