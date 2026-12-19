@@ -86,3 +86,10 @@ python -m uvicorn app.main:app --reload --port 8000
 ## 八、声明
 
 本项目为开源创新技术课程合成演练，所有业务事实均标注来源编号（f00–f54），模拟数据均已声明。不代表真实授权、业务执行或客户验收。
+## 九、最新进展（2026-12-20 更新）
+
+- 已补传 `agent-system/` 完整可运行源码（config.yaml、requirements.txt、app/、samples/、tests/、scripts/run_harness.py），以该目录为准。
+- 模型接入：Ollama `qwen3.5:9b`（OpenAI 兼容接口），真实请求与返回见 `docs/模型调用证据-ollama.json` / `.png`，密钥仅走环境变量 `AGENT_LLM_KEY`。
+- 智能体机制：工具调用（只读导入、单证包查询）、人工确认与人工队列、审计留痕（audit_logs）、权限红线（只读与角色控制，禁止审批与放行）、工作流编排（workflow.py）。
+- 测试验证：pytest + httpx，`python scripts/run_harness.py`，**14/14 通过**，详见 `docs/测试报告/测试工具使用报告_自测_f25011209_舒彤.docx`。
+- 在线部署：https://doc-consistency-agent.app.workbuddy.host/?sharecode=3YZQZ7WOLR
